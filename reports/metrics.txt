@@ -1,0 +1,16 @@
+CarDekho Used Car Price Prediction — Model Metrics
+=======================================================
+
+                             MAE           RMSE        R2
+Model                                                    
+Random Forest      105679.159596  289685.118825  0.861983
+Decision Tree      128815.403958  328119.861456  0.822929
+Gradient Boosting  105083.883561  353333.476090  0.794671
+Lasso Regression   261627.270557  447100.928677  0.671230
+Linear Regression  261711.549951  447115.247207  0.671209
+Ridge Regression   261741.784473  447161.930896  0.671140
+
+Best Model: Random Forest
+R2 Score : 0.8620
+MAE      : Rs.105,679
+RMSE     : Rs.289,685
