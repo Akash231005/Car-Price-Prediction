@@ -4,7 +4,7 @@ An end-to-end Machine Learning project that predicts the **selling price of used
 
 ---
 
-## 📌 Table of Contents
+## 📌 Table of Contents  
 
 - [Problem Statement](#problem-statement)
 - [Dataset](#dataset)

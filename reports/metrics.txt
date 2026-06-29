@@ -1,4 +1,4 @@
-CarDekho Used Car Price Prediction — Model Metrics
+CarDekho Used Car Price Prediction ï¿½ Model Metrics
 =======================================================
 
                              MAE           RMSE        R2
